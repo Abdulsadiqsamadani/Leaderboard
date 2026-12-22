@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  gap: 3rem;
+  padding: 2rem;
+}
+
+.scores-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.scores-list {
+  list-style: none;
+  padding: 0;
+  border: 1px solid #000;
+}
+
+.scores-list li {
+  padding: 0.5rem;
+}
+
+.scores-list li:nth-child(even) {
+  background-color: #eee;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+form button {
+  align-self: flex-end;
+}
